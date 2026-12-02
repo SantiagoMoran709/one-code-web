@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bruma, proyecto de muestra para una cafetería con varias sucursales, creado por ONE CODE.">
+  <title>Bruma · Café y lugares para quedarse | ONE CODE</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer>
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="demo-note">Proyecto de muestra · Sucursales y horarios ilustrativos <a href="../../#mas-demos">Volver a ONE CODE</a>
+</div>
+  <header class="header">
+<a class="wordmark" href="./">bruma<span>CAFÉ DE TODOS LOS DÍAS</span>
+</a>
+<nav aria-label="Principal">
+<a href="#carta">La carta</a>
+<a href="#lugares">Nuestros lugares</a>
+</nav>
+</header>
+  <main id="contenido">
+    <section class="hero">
+      <img src="../cafe-estudio/images/interior-1280.webp" alt="Interior de una cafetería con mesas y luz natural" width="1280" height="853" fetchpriority="high">
+      <div class="hero-copy">
+<p>CAFÉ · CONVERSACIONES · PAUSAS</p>
+<h1>Siempre hay<br>un lugar<br>
+<em>para quedarte.</em>
+</h1>
+<a class="button light" href="#lugares">Encontrá tu Bruma</a>
+</div>
+    </section>
+    <section class="welcome wrap">
+<p class="label">EL GUSTO DE VOLVER</p>
+<h2>Una buena taza.<br>Muchas formas de disfrutarla.</h2>
+<p>Para empezar el día, encontrarte con alguien o hacer una pausa. Cada espacio tiene su propio ritmo. El café nos reúne.</p>
+</section>
+    <section class="carta wrap" id="carta" aria-labelledby="carta-title">
+<div class="section-heading">
+<h2 id="carta-title">Lo que nos reúne</h2>
+<p>Una selección de nuestra carta de muestra.</p>
+</div>
+<div class="food-grid">
+      <article>
+<img src="../cafe-estudio/images/latte-640.webp" alt="Café latte" width="640" height="480" loading="lazy">
+<h3>Café a tu ritmo</h3>
+<p>Espresso, americano o latte. Elegí cómo empezar tu pausa.</p>
+</article>
+      <article>
+<img src="../cafe-estudio/images/croissant-640.webp" alt="Croissants de mantequilla" width="640" height="480" loading="lazy">
+<h3>Del horno a tu mesa</h3>
+<p>Panadería para acompañar una buena conversación.</p>
+</article>
+      <article>
+<img src="../cafe-estudio/images/cheesecake-640.webp" alt="Porción de cheesecake" width="640" height="480" loading="lazy">
+<h3>Un final dulce</h3>
+<p>Postres para compartir o disfrutar a tu manera.</p>
+</article>
+    </div>
+</section>
+    <section class="locations" id="lugares" aria-labelledby="locations-title">
+<div class="wrap">
+      <div class="section-heading">
+<div>
+<p class="label">TRES ESPACIOS, UN MISMO CAFÉ</p>
+<h2 id="locations-title">Elegí dónde encontrarnos.</h2>
+</div>
+<p>Explorá cómo se presentan distintas sucursales en una sola web.</p>
+</div>
+      <div class="location-controls" role="group" aria-label="Elegir sucursal" hidden>
+<button type="button" data-place="zona4" aria-pressed="true">Zona 4</button>
+<button type="button" data-place="zona10" aria-pressed="false">Zona 10</button>
+<button type="button" data-place="antigua" aria-pressed="false">Antigua</button>
+</div>
+      <div class="location-list" aria-live="polite">
+        <article class="location" id="zona4">
+<img src="../cafe-estudio/images/interior-1280.webp" alt="Mesas de cafetería junto a un ventanal" width="1280" height="853" loading="lazy">
+<div>
+<p class="label">CIUDAD DE GUATEMALA</p>
+<h3>Bruma Zona 4</h3>
+<p>Una pausa entre el trabajo y las ideas. Mesas para una charla o una tarde con tu laptop.</p>
+<dl>
+<dt>Zona de referencia</dt>
+<dd>Zona 4 · Dirección por definir</dd>
+<dt>Horario de muestra</dt>
+<dd>Lunes a viernes, 7:00 a 19:00<br>Sábado, 8:00 a 17:00 · Domingo cerrado</dd>
+<dt>En este espacio</dt>
+<dd>Mesas de trabajo · Wi-Fi · Café para llevar</dd>
+</dl>
+</div>
+</article>
+        <article class="location" id="zona10">
+<img src="../cafe-estudio/images/hero-1280.webp" alt="Café servido en una taza" width="1280" height="853" loading="lazy">
+<div>
+<p class="label">CIUDAD DE GUATEMALA</p>
+<h3>Bruma Zona 10</h3>
+<p>Un encuentro antes de la oficina o un café al terminar el día. Pasá por tu bebida favorita.</p>
+<dl>
+<dt>Zona de referencia</dt>
+<dd>Zona 10 · Dirección por definir</dd>
+<dt>Horario de muestra</dt>
+<dd>Lunes a viernes, 6:30 a 20:00<br>Sábado y domingo, 8:00 a 18:00</dd>
+<dt>En este espacio</dt>
+<dd>Barra de café · Mesas compartidas · Para llevar</dd>
+</dl>
+</div>
+</article>
+        <article class="location" id="antigua">
+<img src="../cafe-estudio/images/croissant-1280.webp" alt="Panadería para acompañar el café" width="1280" height="853" loading="lazy">
+<div>
+<p class="label">SACATEPÉQUEZ</p>
+<h3>Bruma Antigua</h3>
+<p>El plan de bajar el ritmo. Un café, algo del horno y tiempo para conversar.</p>
+<dl>
+<dt>Zona de referencia</dt>
+<dd>Antigua Guatemala · Dirección por definir</dd>
+<dt>Horario de muestra</dt>
+<dd>Lunes a domingo, 8:00 a 19:00</dd>
+<dt>En este espacio</dt>
+<dd>Panadería · Mesas para grupos · Café para llevar</dd>
+</dl>
+</div>
+</article>
+      </div>
+      <p class="location-note">Bruma es una marca ficticia. Los lugares, servicios y horarios muestran cómo funcionaría la web de una cafetería.</p>
+    </div>
+</section>
+    <section class="closing wrap">
+<h2>Tu cafetería.<br>Todos sus lugares.</h2>
+<p>Mostrá cada sucursal con sus propios horarios, fotos y ubicación.</p>
+<a class="button" href="../../#contacto">Quiero una web así con ONE CODE</a>
+</section>
+  </main>
+  <footer class="wrap">
+<a class="wordmark" href="./">bruma</a>
+<span>Concepto de muestra de ONE CODE</span>
+<a href="../../">Ver ONE CODE</a>
+</footer>
+</body>
+</html>

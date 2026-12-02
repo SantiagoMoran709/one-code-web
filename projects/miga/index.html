@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Miga, un proyecto de muestra de menú digital para cafeterías creado por ONE CODE.">
+  <title>Miga · Menú digital de muestra | ONE CODE</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer>
+</script>
+</head>
+<body>
+  <a class="skip" href="#menu">Saltar al menú</a>
+  <div class="demo-note">Proyecto de muestra de ONE CODE <a href="../../#mas-demos">Volver a los proyectos</a>
+</div>
+  <header class="masthead">
+    <a class="logo" href="./" aria-label="Miga, inicio">miga<span>CAFÉ & PAN</span>
+</a>
+    <a class="contact" href="../../#contacto">Quiero un menú así</a>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">HECHO PARA TU PAUSA</p>
+        <h1>Un café.<br>Algo rico.<br>
+<em>Un ratito para vos.</em>
+</h1>
+        <p>Explorá nuestra carta y encontrá tu próxima combinación favorita.</p>
+        <a class="solid" href="#menu">Explorar el menú</a>
+      </div>
+      <img src="../cafe-estudio/images/croissant-1280.webp" alt="Croissants recién horneados" width="1280" height="960" fetchpriority="high">
+    </section>
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="menu-heading">
+<h2 id="menu-title">¿Qué se te antoja?</h2>
+<p>Carta ilustrativa · Consultá precios y disponibilidad en el local.</p>
+</div>
+      <div class="menu-tools">
+        <div class="filters" role="group" aria-label="Categorías del menú">
+          <button type="button" data-category="todo" aria-pressed="true">Todo</button>
+          <button type="button" data-category="cafe" aria-pressed="false">Café</button>
+          <button type="button" data-category="frio" aria-pressed="false">Bebidas frías</button>
+          <button type="button" data-category="comida" aria-pressed="false">Para acompañar</button>
+        </div>
+        <label class="search">Buscar en el menú<input type="search" id="search" placeholder="Por ejemplo, latte" autocomplete="off">
+</label>
+      </div>
+      <p class="result-count" role="status" aria-live="polite" id="results">
+</p>
+      <div class="products">
+        <article data-type="cafe">
+<img src="../cafe-estudio/images/espresso-640.webp" alt="Taza de espresso" width="640" height="480" loading="lazy">
+<div>
+<h3>Espresso</h3>
+<p>Un café corto, de aroma intenso y cuerpo completo.</p>
+<span>Café caliente</span>
+</div>
+</article>
+        <article data-type="cafe">
+<img src="../cafe-estudio/images/latte-640.webp" alt="Latte con arte en la espuma" width="640" height="480" loading="lazy">
+<div>
+<h3>Latte</h3>
+<p>Espresso y leche cremosa, para tomártelo con calma.</p>
+<span>Contiene leche</span>
+</div>
+</article>
+        <article data-type="frio">
+<img src="../cafe-estudio/images/frappe-640.webp" alt="Bebida fría de café" width="640" height="480" loading="lazy">
+<div>
+<h3>Café helado</h3>
+<p>Tu pausa de café, bien fría y con mucho hielo.</p>
+<span>Bebida fría</span>
+</div>
+</article>
+        <article data-type="comida">
+<img src="../cafe-estudio/images/croissant-640.webp" alt="Croissant de mantequilla" width="640" height="480" loading="lazy">
+<div>
+<h3>Croissant</h3>
+<p>Capas crujientes y un centro suave de mantequilla.</p>
+<span>Contiene trigo y leche</span>
+</div>
+</article>
+        <article data-type="comida">
+<img src="../cafe-estudio/images/cheesecake-640.webp" alt="Porción de cheesecake" width="640" height="480" loading="lazy">
+<div>
+<h3>Cheesecake</h3>
+<p>Una porción cremosa para acompañar tu bebida.</p>
+<span>Contiene leche, trigo y huevo</span>
+</div>
+</article>
+        <article data-type="comida">
+<img src="../cafe-estudio/images/sandwich-640.webp" alt="Sándwich servido en pan tostado" width="640" height="480" loading="lazy">
+<div>
+<h3>Sándwich de la casa</h3>
+<p>Pan tostado con vegetales para una pausa salada.</p>
+<span>Contiene trigo</span>
+</div>
+</article>
+      </div>
+      <p class="empty" hidden>Probá con otro nombre o elegí otra categoría.</p>
+      <p class="allergy">En una cafetería real, consultá al equipo sobre ingredientes y alérgenos antes de ordenar.</p>
+    </section>
+    <aside class="closing">
+<h2>El menú, en tu celular.</h2>
+<p>Un ejemplo de la página que tus clientes pueden abrir desde el QR de su mesa.</p>
+<a class="solid" href="../../#contacto">Cotizar mi menú con ONE CODE</a>
+</aside>
+  </main>
+  <footer>
+<span>Miga · Marca y carta de muestra</span>
+<a href="../../">Creado por ONE CODE</a>
+</footer>
+</body>
+</html>

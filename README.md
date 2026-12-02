@@ -21,3 +21,9 @@ El número confirmado de ONE CODE se configura en `contactConfig.whatsappNumber`
 - `assets/cafe-estudio-portada.jpg`: captura de la portada de la demo compilada.
 - Para actualizar: ejecutar npm ci y npm run build en el código fuente, y copiar dist a projects/cafe-estudio.
 - Demo sin pedidos reales, con datos ilustrativos y WhatsApp pendiente.
+
+## Más proyectos de muestra
+- `projects/miga/`: menú digital estático con búsqueda por nombre y filtros por categoría. Muestra la experiencia que se puede enlazar desde un QR. Para imprimir un QR, debe generarse con la URL definitiva de la cafetería.
+- `projects/bruma/`: web estática con selector de tres sucursales. Marcas, horarios y ubicaciones son ficticios. Las direcciones deben completarse con información confirmada antes de agregar enlaces a mapas.
+- Ambas demos usan HTML, CSS y JavaScript sin compilación. Las fotos se reutilizan de `projects/cafe-estudio/images/`, con sus fuentes en `sources.txt`. Conservá esa carpeta al publicar el repositorio.
+- Los enlaces de cotización regresan al contacto de ONE CODE. La configuración del número sigue centralizada en `app.js`.
