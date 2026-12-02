@@ -27,3 +27,4 @@ El número confirmado de ONE CODE se configura en `contactConfig.whatsappNumber`
 - `projects/bruma/`: web estática con selector de tres sucursales. Marcas, horarios y ubicaciones son ficticios. Las direcciones deben completarse con información confirmada antes de agregar enlaces a mapas.
 - Ambas demos usan HTML, CSS y JavaScript sin compilación. Las fotos se reutilizan de `projects/cafe-estudio/images/`, con sus fuentes en `sources.txt`. Conservá esa carpeta al publicar el repositorio.
 - Los enlaces de cotización regresan al contacto de ONE CODE. La configuración del número sigue centralizada en `app.js`.
+- Las portadas ilustradas de ALBOR CAFÉ y ENTRE CERROS fueron generadas con ImageGen para estos conceptos. Se sirven como JPEG adaptable a 640 px y 1122 px. Las fotos de los productos y espacios conservan sus referencias en `projects/cafe-estudio/images/sources.txt`.
