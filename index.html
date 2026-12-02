@@ -18,8 +18,8 @@
   <meta property="og:image:height" content="682">
   <meta property="og:image:alt" content="Monograma OC de ONE CODE">
   <link rel="icon" href="assets/one-code-logo.svg">
-  <link rel="stylesheet" href="styles.css?v=portada-6">
-  <script src="app.js?v=portada-5" defer></script>
+  <link rel="stylesheet" href="styles.css?v=cotizaciones-1">
+  <script src="app.js?v=cotizaciones-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -29,81 +29,78 @@
         <img src="assets/one-code-logo.svg" alt="" width="34" height="31">
         <span>ONE CODE<small>DESARROLLO WEB</small></span>
       </a>
-      <nav aria-label="Principal">
-        <a href="#inicio">Inicio</a>
+      <button class="menu-toggle" type="button" aria-controls="navegacion" aria-expanded="false" hidden>Menú</button>
+      <nav id="navegacion" aria-label="Principal">
+        <a href="#ejemplo">Café Estudio</a>
         <a href="#servicios">Servicios</a>
-        <a href="#ejemplo">Demostraciones</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main id="contenido" tabindex="-1">
-    <section class="wrap hero" id="inicio" aria-labelledby="inicio-titulo" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="inicio-titulo" tabindex="-1">
       <div class="hero-copy">
-        <h1 id="inicio-titulo">Páginas web para negocios <em>en Guatemala.</em></h1>
-        <p>Creo sitios para que tus clientes conozcan tu negocio y encuentren lo que buscan desde el celular.</p>
+        <h1 id="inicio-titulo">Tu negocio, <span>en una web</span></h1>
+        <p>Hacemos páginas para negocios en Guatemala. Tus clientes pueden ver tu menú o servicios, consultar horarios, encontrar tu ubicación y escribirte por WhatsApp con un botón.</p>
         <div class="actions">
-          <a class="button" data-whatsapp="general" hidden>Cotizar por WhatsApp <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" id="demo-action" href="#ejemplo">Ver demo <span aria-hidden="true">↓</span></a>
+          <a class="button" data-whatsapp="general" hidden>Cotizar por WhatsApp</a>
+          <a class="button button-outline" href="projects/cafe-estudio/">Ver demo de Café Estudio</a>
         </div>
       </div>
-      <div class="hero-mark" aria-hidden="true"><div class="grid-art"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="scan-line"></div><span class="coordinate">ONE CODE / DESARROLLO WEB</span><span class="cross">+</span>
-        <img src="assets/one-code-logo.svg" alt="Monograma OC de ONE CODE" width="270" height="247"><div class="art-tag tag-one"><b>✳</b> Diseño que conecta</div><div class="art-tag tag-two"><b>&lt;/&gt;</b> Código que resuelve</div><div class="art-bottom"><span>DISEÑO → DESARROLLO → TU WEB</span><b>✳</b></div>
-      </div><div class="hero-bottom"><span>Una presencia que representa tu negocio.</span><a href="#servicios">Conocé los servicios ↓</a></div>
-    </section>
-
-    <section class="wrap section services" id="servicios" aria-labelledby="servicios-titulo" tabindex="-1">
-      <p class="section-label">SERVICIOS</p><h2 id="servicios-titulo">Tu negocio.<br><span>Su siguiente versión.</span></h2>
-      <div class="service-grid">
-        <article class="service">
-          <span class="service-symbol" aria-hidden="true">↗</span><h3>Página informativa</h3>
-          <p>Una página que presenta tu negocio, tus servicios, tus horarios y cómo encontrarte.</p>
-          <a class="text-link" data-whatsapp="pagina" aria-label="Cotizar página informativa" hidden>Cotizar <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="service">
-          <span class="service-symbol" aria-hidden="true">▦</span><h3>Menú o catálogo digital</h3>
-          <p>Un menú o catálogo con fotos y precios que tus clientes pueden consultar desde el celular.</p>
-          <a class="text-link" data-whatsapp="menu" aria-label="Cotizar menú o catálogo digital" hidden>Cotizar <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="service">
-          <span class="service-symbol" aria-hidden="true">✳</span><h3>Rediseño web</h3>
-          <p>Una versión renovada de tu sitio con contenido mejor organizado y navegación más clara en el celular.</p>
-          <a class="text-link" data-whatsapp="rediseno" aria-label="Cotizar rediseño web" hidden>Cotizar <span aria-hidden="true">↗</span></a>
-        </article>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="grid-art"></div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="scan-line"></div>
+        <img src="assets/one-code-logo.svg" alt="" width="270" height="247">
       </div>
     </section>
 
     <section class="demos section" id="ejemplo" aria-labelledby="ejemplo-titulo" tabindex="-1">
-      <div class="wrap">
-        <p class="section-label">DEMOSTRACIONES</p><h2 id="ejemplo-titulo">Ideas que toman forma.</h2>
-        <p class="demos-intro">Explorá ejemplos de lo que puedo crear para tu negocio.</p>
-        <div class="demo-gallery">
-          <article class="demo-card" aria-labelledby="cafe-titulo">
-            <div class="demo-preview">
-              <img src="assets/cafe-estudio-color.png" alt="Portada de Café Estudio con una foto de café y accesos al menú y a la ubicación" width="1425" height="990" loading="lazy">
-            </div>
-            <div class="demo-copy">
-              <p class="demo-label">Demo de cafetería</p>
-              <h3 id="cafe-titulo">Café Estudio</h3>
-              <p>Permite consultar el menú, los precios y la ubicación de una cafetería desde el celular.</p>
-              <a class="button button-outline" href="projects/cafe-estudio/" aria-label="Abrir demo de Café Estudio">Abrir demo <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
+      <div class="wrap demo-layout">
+        <div class="demo-copy">
+          <p class="section-label">Proyecto de muestra</p>
+          <h2 id="ejemplo-titulo">Café Estudio</h2>
+          <p>Una web de ejemplo para una cafetería. En la demo podés explorar el menú, consultar los horarios y ver cómo llegar.</p>
+          <a class="button button-outline" href="projects/cafe-estudio/">Ver demo de Café Estudio</a>
         </div>
+        <a class="demo-preview" href="projects/cafe-estudio/" aria-label="Abrir la demo de Café Estudio">
+          <img src="assets/cafe-estudio-portada.jpg" alt="Captura de la portada de Café Estudio con una foto de café y accesos al menú y a la ubicación" width="1425" height="825" loading="lazy">
+        </a>
       </div>
+    </section>
+
+    <section class="wrap section services" id="servicios" aria-labelledby="servicios-titulo" tabindex="-1">
+      <h2 id="servicios-titulo">Servicios web</h2>
+      <div class="service-grid">
+        <article class="service">
+          <span class="service-symbol" aria-hidden="true">↗</span><h3>Página informativa</h3>
+          <p>Una página que presenta tu negocio, tus servicios, tus horarios y cómo encontrarte.</p>
+          <a class="text-link" data-whatsapp="pagina" aria-label="Cotizar página informativa por WhatsApp" hidden>Cotizar por WhatsApp</a>
+        </article>
+        <article class="service">
+          <span class="service-symbol" aria-hidden="true">▦</span><h3>Menú o catálogo digital</h3>
+          <p>Un menú o catálogo con fotos y precios que tus clientes pueden consultar desde el celular.</p>
+          <a class="text-link" data-whatsapp="menu" aria-label="Cotizar menú o catálogo digital por WhatsApp" hidden>Cotizar por WhatsApp</a>
+        </article>
+        <article class="service">
+          <span class="service-symbol" aria-hidden="true">✳</span><h3>Rediseño web</h3>
+          <p>Una versión renovada de tu sitio con contenido mejor organizado y navegación más clara en el celular.</p>
+          <a class="text-link" data-whatsapp="rediseno" aria-label="Cotizar rediseño web por WhatsApp" hidden>Cotizar por WhatsApp</a>
+        </article>
+      </div>
+      <p class="secondary-services">También desarrollamos sistemas a medida y automatizaciones para tareas de tu negocio.</p>
     </section>
 
     <section class="contact section" id="contacto" aria-labelledby="contacto-titulo" tabindex="-1">
       <div class="wrap contact-grid">
         <div>
-          <p class="section-label">CONTACTO</p>
-          <h2 id="contacto-titulo">Tu próxima web.<br><em>Empecemos a crear.</em></h2>
-          <p>Contame qué necesitás para tu negocio y te ayudo a definir una página clara, útil y fácil de consultar.</p>
+          <h2 id="contacto-titulo">Pedí una cotización</h2>
+          <p>Contanos qué negocio tenés y qué querés mostrar en tu web.</p>
         </div>
         <div class="contact-action">
-          <span class="contact-symbol" aria-hidden="true">↗</span>
-          <a class="button button-light" data-whatsapp="general" hidden>Cotizar por WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" data-whatsapp="general" hidden>Cotizar por WhatsApp</a>
           <p>Podés revisar el mensaje en WhatsApp antes de enviarlo.</p>
         </div>
       </div>
@@ -113,7 +110,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>ONE CODE · Guatemala</p>
-      <a href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+      <a href="#inicio">Volver al inicio</a>
     </div>
   </footer>
 </body>
